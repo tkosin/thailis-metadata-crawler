@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Output files (crawled data)
+output/metadata/*.json
+output/failed/*.json
+output/state/*.json
+
+# But keep directory structure
+!output/metadata/.gitkeep
+!output/failed/.gitkeep
+!output/state/.gitkeep
+
+# Logs
+logs/*.log
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.html
+*.tmp
+crawler_output.log
+nohup.out
+
+# Sample/test files
+parsed_metadata.json
+sample_metadata_extracted.json

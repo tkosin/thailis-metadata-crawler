@@ -1,0 +1,35 @@
+base_url: https://tdc.thailis.or.th/tdc/
+crawler:
+  browser_headless: true
+  start_from: 0
+  test_limit: null
+  total_records: 688479
+  use_browser: true
+http:
+  headers:
+    Accept: text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8
+    Accept-Encoding: gzip, deflate
+    Accept-Language: th,en-US;q=0.9,en;q=0.8
+  user_agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML,
+    like Gecko) Chrome/120.0.0.0 Safari/537.36
+logging:
+  console: true
+  file: true
+  format: '%(asctime)s - %(name)s - %(levelname)s - %(message)s'
+  level: INFO
+output:
+  failed_dir: output/failed
+  log_dir: logs
+  metadata_dir: output/metadata
+  state_dir: output/state
+rate_limit:
+  max_delay: 3.0
+  min_delay: 2.0
+retry:
+  backoff_factor: 2.0
+  max_attempts: 3
+  timeout: 30
+state:
+  checkpoint_interval: 100
+  failed_file: failed_records.json
+  state_file: crawler_state.json
