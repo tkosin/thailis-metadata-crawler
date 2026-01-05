@@ -12,7 +12,9 @@
       "Bash(tail:*)",
       "Bash(pkill:*)",
       "Bash(git init:*)",
-      "Bash(git add:*)"
+      "Bash(git add:*)",
+      "Bash(git commit -m \"$\\(cat <<''EOF''\nInitial commit: TDC Metadata Crawler\n\nFull-featured Python crawler for Thailand Digital Collection \\(TDC\\)\n\nFeatures:\n- Browser automation with Selenium WebDriver\n- Dublin Core metadata extraction \\(21 fields\\)\n- Resume capability with state management\n- Pagination support for 688,479 records\n- Rate limiting \\(2-3 sec/request\\)\n- Detailed logging and progress tracking\n- Retry mechanism with exponential backoff\n\nProject structure:\n- production_crawler.py: Production crawler with pagination\n- simple_crawler.py: Simple test crawler\n- src/browser_client.py: Selenium browser automation\n- src/parser.py: Dublin Core metadata parser\n- src/state_manager.py: State & resume management\n- src/logger.py: Logging setup\n- config.yaml: Configuration file\n- QUICKSTART.md: Quick start guide\n\n🤖 Generated with [Claude Code]\\(https://claude.com/claude-code\\)\n\nCo-Authored-By: Claude <noreply@anthropic.com>\nEOF\n\\)\")",
+      "Bash(git commit:*)"
     ]
   }
 }
